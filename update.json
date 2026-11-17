@@ -1,16 +1,16 @@
 {
-    "tag_name":  "v1.0.6",
-    "published_at":  "2026-11-12T14:39:05Z",
+    "tag_name":  "v1.0.7",
+    "published_at":  "2026-11-17T11:12:00Z",
     "assets":  [
                    {
-                       "browser_download_url":  "https://github.com/wanaigc/CraftKeeper/releases/download/v1.0.6/craftkeeper.exe",
+                       "browser_download_url":  "https://github.com/wanaigc/CraftKeeper/releases/download/v1.0.7/craftkeeper.exe",
                        "name":  "craftkeeper.exe",
-                       "digest":  "dbe769405a70579874f0aa70e070bd1e1f102c35a67811ac57dd200bb6ce8caa"
+                       "digest":  "ac38af3d939fe4f6b994506ef9d2564c6cb5d093282ed974cc0b7c184d3d74cd"
                    },
                    {
-                       "browser_download_url":  "https://github.com/wanaigc/CraftKeeper/releases/download/v1.0.6/craftkeeper.dmg",
+                       "browser_download_url":  "https://github.com/wanaigc/CraftKeeper/releases/download/v1.0.7/craftkeeper.dmg",
                        "name":  "craftkeeper.dmg",
-                       "digest":  "9effd8d60471d67f83cb2f7e1ec3b562598d0c67f58e8cd490949b5aa49ad20c"
+                       "digest":  "baade5421b050c274d240eb1cf9e851fa25619832af7d227849c852514c7ea53"
                    }
                ]
 }
