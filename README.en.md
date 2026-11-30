@@ -44,7 +44,7 @@ CraftKeeper manages all of the following creative tools from one place:
 | EffectCraft | Motion graphics & visual effects |
 | SoundCraft | Audio recording, mixing & production |
 | GridCraft | Spreadsheet & data analysis |
-| AniCraft | 2D animation & keyframe drawing (coming soon, not installable yet) |
+| AniCraft | 2D animation & keyframe drawing |
 | CADCraft | Engineering drawing & CAD documents |
 | PdfCraft | PDF reading, organizing & protection |
 | VectorCraft | Vector drawing, lossless & infinitely scalable |
@@ -52,6 +52,12 @@ CraftKeeper manages all of the following creative tools from one place:
 | MaterialCraft | Node-based material designer |
 | Craft Anything | Deconstruct how any software works, then rebuild it |
 | PresentCraft | Write your speech in Markdown, design in one click, present or export anywhere |
+| ShapeCraft | Direct-modeling CAD: sketch, pull into a solid, export STL for printing |
+| AutoCraft | Repo automation: triage GitHub issues & PRs locally, then review, fix and merge on request |
+| StencilCraft | Laser & vinyl cutting prep (very early development, no installer yet) |
+| TokenCraft | One gateway for image, video, audio, language model and 3D providers, with routing and cost tracing |
+
+> AutoCraft, StencilCraft and TokenCraft are recent additions and have no official installer yet (the card shows "Latest: —"); CraftKeeper picks them up automatically once a release is published.
 
 ## Quick Start
 
