@@ -53,6 +53,11 @@ CraftKeeper 支持以下创作软件，一个工具统一管理：
 | Craft Anything | 软件复刻 | 拆解任意软件工作原理，动手复刻构建 |
 | PresentCraft | 演示文稿 | 用 Markdown 编写演讲稿，一键设计，随时演示或导出 |
 | ShapeCraft | 实体建模 | 草图推拉成实体，导出 STL 直接打印 |
+| AutoCraft | 仓库自动化 | 把 issue 与 PR 收进本地库，分派后按指令完成评审、修复与合并 |
+| StencilCraft | 刻绘准备 | 为激光与刻字机准备切割图形（早期开发，暂未发布安装包） |
+| TokenCraft | 模型网关 | 一个网关聚合多家 AI 服务商，路由图像/视频/音频/语言/3D 请求并追踪用量成本 |
+
+> AutoCraft / StencilCraft / TokenCraft 是近期新增的 \*Craft 产品，官方目前尚未发布安装包（卡片显示「最新：—」）；一旦有 Release，CraftKeeper 会自动识别并可安装。
 
 ## 快速开始
 
